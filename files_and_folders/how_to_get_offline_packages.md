@@ -4,7 +4,7 @@
 
 
 
-### The Steps i am following...
+### The Steps i am following in each of the download steps...
 
 ```
 sudo dpkg -i *.deb
@@ -64,14 +64,21 @@ wget -i ../4_packages_xfce4-eyes-plugin.txt
 
 
 <!-- Below will use to wifi will work from now. -->
-### 5. sudo apt install linux-headers-$(uname -r) build-essential bcmwl-kernel-source
+
+### 5 in 26.04 LTS i will do the things of:
+`
+Same AS Doing This below is Below
+
+sudo apt install -y broadcom-sta-dkms network-manager-gnome linux-headers-$(uname -r) build-essential
+`
 
 ```
-sudo apt-get install --print-uris --yes linux-headers-$(uname -r) build-essential bcmwl-kernel-source | grep ^\' | cut -d\' -f2 > 5_packages_wifi.txt
-
 mkdir 5_dependencies_wifi
-
 cd 5_dependencies_wifi
+
+sudo apt-get install --print-uris --yes \
+  linux-headers-$(uname -r) build-essential broadcom-sta-dkms network-manager-gnome \
+  | grep "^'" | cut -d"'" -f2 > ../5_packages_wifi.txt
 
 wget -i ../5_packages_wifi.txt
 ```
@@ -80,7 +87,10 @@ wget -i ../5_packages_wifi.txt
 
 
 
+
 ### 6 & 7: For Bluetooth Connections i need to follow the below things.
+In 26.04 i still has some problem about the bluetooth. ???
+
 Below is the reasons and some information about the bluetooth settings...
 
 ```
@@ -124,7 +134,6 @@ sudo apt remove -y pulseaudio pulseaudio-module-bluetooth
 ```
 
 
-
 ### 7. sudo apt install pipewire-audio 
 
 ```
@@ -152,23 +161,20 @@ sudo apt remove pulseaudio pulseaudio-module-bluetooth
 
 ### 8. xfce4 Docklike Panel (Different Ways To install)
 
-```
-sudo add-apt-repository ppa:xubuntu-dev/extras
-sudo apt update
-sudo apt install xfce4-docklike-plugin
-```
+### 26.04 
+i dont need upper like in this os i have this present already.
+This version make install easy just by normal apt apps.
 
-The Download link for this i have. 
-Direct Download Link of [Docklike Panel Plugin](https://ppa.launchpadcontent.net/xubuntu-dev/extras/ubuntu/pool/main/x/xfce4-docklike-plugin/xfce4-docklike-plugin_0.4.2-0ppa1~bpo24.04_amd64.deb
-)
-
-[The Offline File is This.](./8_dependencies_xfce4-docklike-plugin/xfce4-docklike-plugin_0.4.2-0ppa1~bpo24.04_amd64.deb)
 
 ```
-sudo dpkg -i 8_dependencies_xfce4-docklike-plugin/xfce4-docklike-plugin_*.deb 
+sudo apt-get install --print-uris --yes xfce4-docklike-plugin | grep ^\' | cut -d\' -f2 > 8_packages_xfce4-docklike-plugin.txt
+
+mkdir -p 8_dependencies_xfce4-docklike-plugin
+
+cd 8_dependencies_xfce4-docklike-plugin
+
+wget -i ../8_packages_xfce4-docklike-plugin.txt
 ```
-
-
 
 
 
@@ -186,6 +192,7 @@ cd 9_dependencies_redshift
 
 wget -i ../9_packages_redshift.txt
 ```
+
 To use Redshift i need to use my custom good way to use this so i should make some terminal shortctus. Now i need to install this, and then use the terminal shortcut as mentioned below:
 
 ```
