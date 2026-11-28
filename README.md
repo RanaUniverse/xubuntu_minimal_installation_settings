@@ -9,7 +9,7 @@ This repository is for making the **Xubuntu Desktop OS** a **good, usable** syst
 Currently, this repo is tested and works with:  
 
 ```
-Xubuntu 24.04.3 LTS ISO
+Xubuntu 26.04.1 LTS ISO
 ```
 
 
@@ -18,17 +18,14 @@ Download Page LInk: https://xubuntu.org/download/
 
 Then i selected Any Country Server and got select the minimal iso file.
 
-Example for[ Australia Server ]([url](https://mirror.aarnet.edu.au/pub/xubuntu/releases/24.04/release/))the below is shows.
+Example for https://torrent.ubuntu.com/tracker_index Then Select one 
 
-
-![xubuntu_24.04.3_download_from_australia_server](./files_and_folders/xubuntu_24.04.3_download_from_australia_server.png)
+I Prefer to download from torrent page here.
 
 
 ## How the config settings wroks here ?
 
 I have now think to keep the config to this repo. 
-
-So that just this one repo can do all the things without any much headache. [So here is the informaiton about the config settings](./files_and_folders/README_for_config_settings.md).
 
 
 ---
